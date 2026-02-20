@@ -1,0 +1,8 @@
+{
+  "name": "DzikirQu AI",
+  "description": "A modern, spiritually focused application for Quran reading, digital Tasbih (Dhikr) counting, and AI-powered Islamic assistance using Gemini.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
